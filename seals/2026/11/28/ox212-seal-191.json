@@ -1,0 +1,15 @@
+{
+  "format": "ox212-seal/1",
+  "sealed_at": "2026-11-28T23:07:00.741Z",
+  "leaves": 2,
+  "first_leaf": 1297,
+  "last_leaf": 1298,
+  "root": "72c958faf6295e9496c3fa55c68a21c580f2387861333a60116e907fd6b429fe",
+  "prev_chain": "7b364f84abfe002207446c26521484c93cc3bd7a3727b221ab96b0b15e1efd28",
+  "chain": "3b45234ca5403be2ebcb8aa08c196b06fc254045a99271a724d709fd53357e0b",
+  "rules": {
+    "leaf": "leaf = sha256(salt || sha256(content))",
+    "tree": "node = sha256(0x01 || left || right); an odd node is paired with itself",
+    "chain": "chain = sha256(prev_chain || root)"
+  }
+}
