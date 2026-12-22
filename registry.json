@@ -1,7 +1,7 @@
 {
   "format": "ox212-seal-registry/1",
   "cadence": "Every hour OX212 looks for new or changed records; a seal is closed only when there is something new to seal.",
-  "checked_at": "2026-12-22T08:07:00.452+00:00",
+  "checked_at": "2026-12-22T09:07:00.567+00:00",
   "rules": {
     "leaf": "leaf = sha256(salt || sha256(content))",
     "tree": "node = sha256(0x01 || left || right); an odd node is paired with itself",
@@ -9,6 +9,30 @@
   },
   "how_to_verify": "Download a manifest and one of its .ots proofs into the same folder, then run: ots verify ox212-seal-<id>.json.ots (https://opentimestamps.org).",
   "seals": [
+    {
+      "id": 339,
+      "sealed_at": "2026-12-22T09:07:00.88518+00:00",
+      "records": 1,
+      "root": "fc254b76134e6d27c4e9f6dbd6d5dc651d8d1c8fd4cfa0a98fb74f27bc28020e",
+      "prev_chain": "6f2f8569c3f92164c852b63cdd4cad47847843b0e2c0242d0af0a17e57a4da00",
+      "chain": "01994057adc037d3157db0352b11b958dd7305f1ad363924cae04d64bada7e4f",
+      "manifest_sha256": "64af65ccb517dbbf483c652e5b973d9df6ff1ba21100d6e026a6de6c8c00f24a",
+      "manifest": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/339",
+      "proofs": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org",
+          "status": "pending",
+          "bitcoin_block": null,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/339/ots?n=0"
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org",
+          "status": "pending",
+          "bitcoin_block": null,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/339/ots?n=1"
+        }
+      ]
+    },
     {
       "id": 338,
       "sealed_at": "2026-12-22T08:07:00.669105+00:00",
