@@ -1,7 +1,7 @@
 {
   "format": "ox212-seal-registry/1",
   "cadence": "Every hour OX212 looks for new or changed records; a seal is closed only when there is something new to seal.",
-  "checked_at": "2026-12-23T02:07:00.635+00:00",
+  "checked_at": "2026-12-23T10:07:00.509+00:00",
   "rules": {
     "leaf": "leaf = sha256(salt || sha256(content))",
     "tree": "node = sha256(0x01 || left || right); an odd node is paired with itself",
@@ -9,6 +9,78 @@
   },
   "how_to_verify": "Download a manifest and one of its .ots proofs into the same folder, then run: ots verify ox212-seal-<id>.json.ots (https://opentimestamps.org).",
   "seals": [
+    {
+      "id": 347,
+      "sealed_at": "2026-12-23T09:07:00.962224+00:00",
+      "records": 32,
+      "root": "5ea176cfa43542896ee833900fbd837392e7ecd306338a4b7681ddfa03ee17cc",
+      "prev_chain": "b002e57ec0378a0f779d72b89c89e42b5cbadb60f2bc2e94783c725edfef9b8e",
+      "chain": "334a8c4eb9f9aef54c69c814bc963e649d65d22fcf828ba374dca6cd0845649d",
+      "manifest_sha256": "ab9a81999cb7c67e0f85c385dc2969deb657aa33ba2f37b8622beeec95d286c0",
+      "manifest": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/347",
+      "proofs": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org",
+          "status": "pending",
+          "bitcoin_block": null,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/347/ots?n=0"
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org",
+          "status": "pending",
+          "bitcoin_block": null,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/347/ots?n=1"
+        }
+      ]
+    },
+    {
+      "id": 346,
+      "sealed_at": "2026-12-23T08:07:01.066592+00:00",
+      "records": 10,
+      "root": "ed3c4fdf9ffd9ef686f28f1b259dcbeeffd085ef3afd2a8ceafc301ea11e43d6",
+      "prev_chain": "21d4b5d91be9bed9fa533365dd5cd1162a4a6b2c3398013068af9584b5bfdcc4",
+      "chain": "b002e57ec0378a0f779d72b89c89e42b5cbadb60f2bc2e94783c725edfef9b8e",
+      "manifest_sha256": "cd716715492065af361161db6a74d8c48ca58ca554a3576f42912db394b0bcba",
+      "manifest": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/346",
+      "proofs": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org",
+          "status": "bitcoin",
+          "bitcoin_block": 981291,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/346/ots?n=0"
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org",
+          "status": "bitcoin",
+          "bitcoin_block": 981292,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/346/ots?n=1"
+        }
+      ]
+    },
+    {
+      "id": 345,
+      "sealed_at": "2026-12-23T07:07:00.848647+00:00",
+      "records": 1,
+      "root": "7e2aafa480920ea25c7e89632a4799060b43e70fba7330f30c207bad239342fd",
+      "prev_chain": "3136f9e969fc4749dbea13e5ab18f9e1cdeab9fe22226cb4b4a570a73de73344",
+      "chain": "21d4b5d91be9bed9fa533365dd5cd1162a4a6b2c3398013068af9584b5bfdcc4",
+      "manifest_sha256": "57cc7da534e4f2422fb383ca07583fdc6630559bb72a8668344118e7cba5d4ae",
+      "manifest": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/345",
+      "proofs": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org",
+          "status": "bitcoin",
+          "bitcoin_block": 981285,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/345/ots?n=0"
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org",
+          "status": "bitcoin",
+          "bitcoin_block": 981286,
+          "ots": "https://app-beta--ox212-ctrader-demo-20260820.netlify.app/api/public/seal/345/ots?n=1"
+        }
+      ]
+    },
     {
       "id": 344,
       "sealed_at": "2026-12-23T00:07:01.088344+00:00",
